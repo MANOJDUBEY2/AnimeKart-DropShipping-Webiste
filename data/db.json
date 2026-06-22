@@ -1,0 +1,151 @@
+{
+  "users": [
+    {
+      "id": "user_admin",
+      "email": "admin@animekart.com",
+      "name": "Saitama Admin",
+      "role": "admin",
+      "passwordHash": "29b7e40549c3ad0eab60d8f2067aca283a22b4244bb3e608f7bce4e5b98027fd"
+    },
+    {
+      "id": "user_cust",
+      "email": "goku@animekart.com",
+      "name": "Son Goku",
+      "role": "customer",
+      "passwordHash": "27c033ac05f94c636ae02dfeee43ba11c33698db790b8403d7a44c9531edad2b"
+    },
+    {
+      "id": "user_umaeskzbw",
+      "email": "manojdubey27oct2005@gmail.com",
+      "name": "manoj",
+      "role": "customer",
+      "passwordHash": "f79496c697a076dc93f2eff2f5f6a19546954875d16b705aa5ce6102a77532c0"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_1",
+      "title": "Neon Violet Jujutsu Sorcerer LED Frame",
+      "slug": "jujutsu-sorcerer-led-frame",
+      "description": "A beautiful acrylic crystal LED light frame showcasing mystical anime sorcerer sigils in premium high-contrast neon shades. Comes with USB controller and multi-shade dimmer.",
+      "price": 34.99,
+      "compareAtPrice": 59.99,
+      "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600&auto=format&fit=crop&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&auto=format&fit=crop&q=80"
+      ],
+      "tags": [
+        "LED",
+        "Jujutsu Kaisen",
+        "Room Decor",
+        "Neon"
+      ],
+      "category": "Home Decor",
+      "animeSeries": "Jujutsu Kaisen",
+      "supplierId": "sup_tokyo_merch",
+      "inventoryCount": 85,
+      "isActive": true
+    },
+    {
+      "id": "prod_2",
+      "title": "Exquisite Demon Slayer Crimson Blade Replica",
+      "slug": "demon-slayer-crimson-katana",
+      "description": "Expertly stylized high-density carbon steel katana sword replica featuring the fiery emblem. Ideal as an aesthetic mantelpiece ornament or direct collectors item.",
+      "price": 119.99,
+      "compareAtPrice": 199.99,
+      "image": "https://images.unsplash.com/photo-1614036417651-efe5912149d8?w=600&auto=format&fit=crop&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1614036417651-efe5912149d8?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1510519138101-570d1dca3d66?w=600&auto=format&fit=crop&q=80"
+      ],
+      "tags": [
+        "Swords",
+        "Cosplay",
+        "Demon Slayer",
+        "Collector"
+      ],
+      "category": "Cosplay Gear",
+      "animeSeries": "Demon Slayer",
+      "supplierId": "sup_kyoto_replicas",
+      "inventoryCount": 14,
+      "isActive": true
+    },
+    {
+      "id": "prod_3",
+      "title": "Shinobi Cloud Cyberpunk Mech Keyboard Keycaps",
+      "slug": "shinobi-cloud-keycaps",
+      "description": "Premium PBT sublimation mechanical keyboard keycaps custom painted in signature crimson-on-slate shinobi red clouds. Cherry MX compatible profile wrapper.",
+      "price": 45,
+      "compareAtPrice": 75,
+      "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=600&auto=format&fit=crop&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1595225476474-87563907a212?w=600&auto=format&fit=crop&q=80"
+      ],
+      "tags": [
+        "Keycaps",
+        "Naruto",
+        "PC Setup",
+        "Cyberpunk"
+      ],
+      "category": "Gaming Accessories",
+      "animeSeries": "Naruto",
+      "supplierId": "sup_asia_tech",
+      "inventoryCount": 150,
+      "isActive": true
+    },
+    {
+      "id": "prod_4",
+      "title": "Limited Edition Shogun Ronin Vinyl Action Statue",
+      "slug": "shogun-ronin-vinyl-figure",
+      "description": "Meticulously crafted heavy vinyl art figurine standing at 12 inches, showcasing fine hand-painted decals, sleek carbon armor, and battle-ready pose.",
+      "price": 89.99,
+      "compareAtPrice": 149.99,
+      "image": "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=600&auto=format&fit=crop&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?w=600&auto=format&fit=crop&q=80"
+      ],
+      "tags": [
+        "Figurine",
+        "Collector",
+        "Samurai",
+        "Cyberpunk"
+      ],
+      "category": "Collectibles",
+      "animeSeries": "Cyberpunk Ronin",
+      "supplierId": "sup_tokyo_merch",
+      "inventoryCount": 22,
+      "isActive": true
+    },
+    {
+      "id": "prod_5",
+      "title": "Ancient forest Forest Guardian Plushie",
+      "slug": "ancient-forest-guardian-plush",
+      "description": "Woven entirely with ultra-soft organic hypoallergenic memory cotton. This double-shaded giant plush friend resembles the classic, warm forest spirit guardian.",
+      "price": 24.99,
+      "compareAtPrice": 39.99,
+      "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&auto=format&fit=crop&q=80",
+      "images": [
+        "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&auto=format&fit=crop&q=80"
+      ],
+      "tags": [
+        "Plushie",
+        "My Neighbor Totoro",
+        "Comfort",
+        "Cute"
+      ],
+      "category": "Collectibles",
+      "animeSeries": "Studio Ghibli",
+      "supplierId": "sup_asia_tech",
+      "inventoryCount": 300,
+      "isActive": true
+    }
+  ],
+  "orders": [],
+  "supplierQueue": [],
+  "sessions": {
+    "eae9a663d6b453be3a512d8ceb3f4c41bfce345e7d8f0106539fc500a5a973d2": "user_admin",
+    "56a8cda8052c17da12e8eea9e9488fb7aec9d9b3001b6d9476736f4d3be7f8b1": "user_admin"
+  }
+}

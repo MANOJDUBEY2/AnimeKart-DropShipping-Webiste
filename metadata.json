@@ -1,0 +1,6 @@
+{
+  "name": "Anime Dropshipping Platform",
+  "description": "AnimeKart dropshipping ecommerce platform with automated supplier integration, a conversational AI Shopping Assistant, and complete sales and dropshipping automation dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
